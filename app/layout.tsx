@@ -70,6 +70,9 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+  verification: {
+    google: "7v9-bg7wir2I37XYNu7sJvsbROE4ypWP_nGMdoWC4-Q",
+  },
 };
 
 const localBusinessSchema = {

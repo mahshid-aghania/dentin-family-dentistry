@@ -776,6 +776,17 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
+                title: "All-on-4 Dental Implants in Vaughan: Meet Dr. Mehdi Adibrad, Experienced Implant Dentist",
+                excerpt: "Meet Dr. Mehdi Adibrad, an experienced implant dentist in Vaughan, and learn what All-on-4 implants are, who may be a candidate, and what the process looks like.",
+                href: "/blog/all-on-4-dental-implants-vaughan-dr-adibrad",
+                image: "/images/dr-adibrad-portrait.jpg",
+                imageClass: "object-cover object-top",
+                date: "December 30, 2026",
+                category: "Dental Implants",
+                readTime: "7 min read",
+                accent: "#0D9488",
+              },
+              {
                 title: "Dental Implant Post-Operative Instructions",
                 excerpt: "A practical dental implant aftercare guide — managing bleeding, swelling and pain, what to eat, healing time, and the warning signs to watch for.",
                 href: "/blog/dental-implant-post-operative-instructions",
@@ -818,7 +829,7 @@ export default function HomePage() {
                     alt={post.title}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-700"
+                    className={`${post.imageClass ?? "object-cover"} group-hover:scale-105 transition-transform duration-700`}
                   />
                   {/* Gradient overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent" />

@@ -11,6 +11,17 @@ export const metadata = {
 
 const posts = [
   {
+    title: "All-on-4 Dental Implants in Vaughan: Meet Dr. Mehdi Adibrad, Experienced Implant Dentist",
+    excerpt:
+      "Meet Dr. Mehdi Adibrad, an experienced implant dentist in Vaughan, and learn what All-on-4 dental implants are, who may be a candidate, and what the process looks like.",
+    date: "December 30, 2026",
+    category: "Dental Implants",
+    readTime: "7 min read",
+    href: "/blog/all-on-4-dental-implants-vaughan-dr-adibrad",
+    image: "/images/dr-adibrad-portrait.jpg",
+    imageClass: "object-cover object-top",
+  },
+  {
     title: "A Pimple or Fistula on the Gum? Don’t Ignore This Sign of Dental Infection",
     excerpt:
       "Have you noticed a small bump, pimple, or opening on your gum that occasionally drains fluid or leaves a bad taste in your mouth?",
@@ -111,7 +122,7 @@ export default function BlogPage() {
                       alt={post.title}
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      className={`${post.imageClass ?? "object-cover"} group-hover:scale-105 transition-transform duration-500`}
                     />
                   </div>
                   <div className="p-6">

@@ -36,6 +36,7 @@ const staticPaths: string[] = [
   "/blog/dental-implant-post-operative-instructions",
   "/blog/why-dental-implants-are-better",
   "/blog/dental-implant-procedure-step-by-step",
+  "/blog/all-on-4-dental-implants-vaughan-dr-adibrad",
   "/patient-education/fistula-pimple-on-gum-dental-infection",
 ];
 
